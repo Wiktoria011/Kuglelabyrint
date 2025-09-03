@@ -1,5 +1,5 @@
 pins.setPull(DigitalPin.P8, PinPullMode.PullUp)
-radio.setGroup(69)
+radio.setGroup(89)
 basic.forever(function () {
     if (pins.digitalReadPin(DigitalPin.P8) == 0) {
         music.play(music.tonePlayable(262, music.beat(BeatFraction.Whole)), music.PlaybackMode.UntilDone)
